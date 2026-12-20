@@ -5,157 +5,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
                        placement, textAlign, offsetX, offsetY, overflow, repeat) {
     var valueStr = (value !== null && value !== undefined) ? value.toString() : 'default';
     switch(valueStr) {
-        case 'SUT_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(196,60,57,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUPW_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(229,182,54,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUTP_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(225,89,137,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'PPUZO':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(190,207,80,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUW_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(152,125,183,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'dren kamienny':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(231,113,72,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUG_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(183,72,75,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUE_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(255,158,23,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'D19_UZBROJENIE_SRK':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(232,113,141,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'D19_UZBROJENIE_KOO':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(141,90,153,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUPG_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(243,166,178,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUS_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(114,155,111,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'D19_Uzbrojenie':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(213,180,60,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'D19_UZBROJENIE_KKR':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(164,113,88,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'PPUZP':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(133,182,111,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case '0 Opis rur oslonowych':
+        case 'SUL_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(125,139,143,0.5)'})}),
@@ -165,7 +15,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'PPINP':
+        case 'PPUZO':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(145,82,45,0.5)'})}),
@@ -175,7 +25,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'PP$$O':
+        case 'SUT_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(190,178,151,0.5)'})}),
@@ -185,7 +35,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUPE_O':
+        case 'SUC_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(196,60,57,0.5)'})}),
@@ -195,7 +45,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUK':
+        case 'SUPE_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(229,182,54,0.5)'})}),
@@ -205,7 +55,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUN_O':
+        case 'PPINP':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(225,89,137,0.5)'})}),
@@ -215,7 +65,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUK_O':
+        case 'PP$$O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(190,207,80,0.5)'})}),
@@ -225,7 +75,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUPS_O':
+        case '0 Opis rur oslonowych':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(152,125,183,0.5)'})}),
@@ -235,7 +85,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUC_O':
+        case 'D19_Uzbrojenie':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(231,113,72,0.5)'})}),
@@ -245,7 +95,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '00__OBIEKTY NIE OBJETE OPERATEM':
+        case 'D19_UZBROJENIE_KKR':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(183,72,75,0.5)'})}),
@@ -255,7 +105,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'PPINO':
+        case 'dren kamienny':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(255,158,23,0.5)'})}),
@@ -265,7 +115,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'D19_UZBROJENIE_ENK':
+        case 'Strzałka':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(232,113,141,0.5)'})}),
@@ -275,7 +125,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'Strzałka':
+        case 'SUPG_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(141,90,153,0.5)'})}),
@@ -285,7 +135,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUP_O':
+        case 'SUN_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(243,166,178,0.5)'})}),
@@ -295,7 +145,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '0':
+        case 'SUK_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(114,155,111,0.5)'})}),
@@ -305,7 +155,7 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUL_O':
+        case 'PPINO':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(213,180,60,0.5)'})}),
@@ -325,10 +175,160 @@ function categories_entitiesP_8(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'bez operatu':
+        case 'SUPW_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(133,182,111,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUE_O':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(125,139,143,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUP_O':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(145,82,45,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'D19_UZBROJENIE_ENK':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(190,178,151,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case '0':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(196,60,57,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'D19_UZBROJENIE_SRK':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(229,182,54,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'PPUZP':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(225,89,137,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUK':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(190,207,80,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'D19_UZBROJENIE_KOO':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(152,125,183,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUG_O':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(231,113,72,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case '00__OBIEKTY NIE OBJETE OPERATEM':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(183,72,75,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUS_O':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(255,158,23,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUW_O':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(232,113,141,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'bez operatu':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(141,90,153,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUPS_O':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(243,166,178,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case 'SUTP_O':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(114,155,111,0.5)'})}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)

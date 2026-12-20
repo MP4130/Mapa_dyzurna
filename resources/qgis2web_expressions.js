@@ -2197,19 +2197,6 @@ function exp_entitiesL_7rule0_eval_expression(context) {
 
 
 function exp_entitiesL_7rule1_eval_expression(context) {
-    // ogr_style = 'PEN(c:#000000,w:0.05g)'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (feature.get('ogr_style')  == 'PEN(c:#000000,w:0.05g)');
-    } else {
-        return (feature.get('ogr_style')  == 'PEN(c:#000000,w:0.05g)');
-    }
-}
-
-
-function exp_entitiesL_7rule2_eval_expression(context) {
     // ogr_style = 'PEN(c:#000000,w:0.13g)'
 
     var feature = context.feature;
@@ -2222,20 +2209,7 @@ function exp_entitiesL_7rule2_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule3_eval_expression(context) {
-    // ogr_style = 'PEN(c:#000000,w:0.15g)'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (feature.get('ogr_style')  == 'PEN(c:#000000,w:0.15g)');
-    } else {
-        return (feature.get('ogr_style')  == 'PEN(c:#000000,w:0.15g)');
-    }
-}
-
-
-function exp_entitiesL_7rule4_eval_expression(context) {
+function exp_entitiesL_7rule2_eval_expression(context) {
     // ogr_style = 'PEN(c:#000000,w:0.18g)'
 
     var feature = context.feature;
@@ -2248,7 +2222,7 @@ function exp_entitiesL_7rule4_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule5_eval_expression(context) {
+function exp_entitiesL_7rule3_eval_expression(context) {
     // ogr_style = 'PEN(c:#000000,w:0.25g)'
 
     var feature = context.feature;
@@ -2261,7 +2235,7 @@ function exp_entitiesL_7rule5_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule6_eval_expression(context) {
+function exp_entitiesL_7rule4_eval_expression(context) {
     // ogr_style = 'PEN(c:#000000,w:0.2g)'
 
     var feature = context.feature;
@@ -2274,7 +2248,7 @@ function exp_entitiesL_7rule6_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule7_eval_expression(context) {
+function exp_entitiesL_7rule5_eval_expression(context) {
     // ogr_style = 'PEN(c:#000000,w:0.3g)'
 
     var feature = context.feature;
@@ -2287,7 +2261,59 @@ function exp_entitiesL_7rule7_eval_expression(context) {
 }
 
 
+function exp_entitiesL_7rule6_eval_expression(context) {
+    // ogr_style = 'PEN(c:#00000000)'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000)');
+    } else {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000)');
+    }
+}
+
+
+function exp_entitiesL_7rule7_eval_expression(context) {
+    // ogr_style = 'PEN(c:#00000000,w:0.05g)'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000,w:0.05g)');
+    } else {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000,w:0.05g)');
+    }
+}
+
+
 function exp_entitiesL_7rule8_eval_expression(context) {
+    // ogr_style = 'PEN(c:#00000000,w:0.13g)'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000,w:0.13g)');
+    } else {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000,w:0.13g)');
+    }
+}
+
+
+function exp_entitiesL_7rule9_eval_expression(context) {
+    // ogr_style = 'PEN(c:#00000000,w:0.15g)'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000,w:0.15g)');
+    } else {
+        return (feature.get('ogr_style')  == 'PEN(c:#00000000,w:0.15g)');
+    }
+}
+
+
+function exp_entitiesL_7rule10_eval_expression(context) {
     // ogr_style = 'PEN(c:#0000ff,w:0.18g)'
 
     var feature = context.feature;
@@ -2300,7 +2326,7 @@ function exp_entitiesL_7rule8_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule9_eval_expression(context) {
+function exp_entitiesL_7rule11_eval_expression(context) {
     // ogr_style = 'PEN(c:#0000ff,w:0.25g)'
 
     var feature = context.feature;
@@ -2313,7 +2339,7 @@ function exp_entitiesL_7rule9_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule10_eval_expression(context) {
+function exp_entitiesL_7rule12_eval_expression(context) {
     // ogr_style = 'PEN(c:#0000ff,w:0.2g)'
 
     var feature = context.feature;
@@ -2326,7 +2352,7 @@ function exp_entitiesL_7rule10_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule11_eval_expression(context) {
+function exp_entitiesL_7rule13_eval_expression(context) {
     // ogr_style = 'PEN(c:#003fff)'
 
     var feature = context.feature;
@@ -2339,20 +2365,7 @@ function exp_entitiesL_7rule11_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule12_eval_expression(context) {
-    // ogr_style = 'PEN(c:#00ff00,w:0.35g)'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (feature.get('ogr_style')  == 'PEN(c:#00ff00,w:0.35g)');
-    } else {
-        return (feature.get('ogr_style')  == 'PEN(c:#00ff00,w:0.35g)');
-    }
-}
-
-
-function exp_entitiesL_7rule13_eval_expression(context) {
+function exp_entitiesL_7rule14_eval_expression(context) {
     // ogr_style = 'PEN(c:#00ffff,w:0.18g)'
 
     var feature = context.feature;
@@ -2365,33 +2378,7 @@ function exp_entitiesL_7rule13_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule14_eval_expression(context) {
-    // ogr_style = 'PEN(c:#260000)'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (feature.get('ogr_style')  == 'PEN(c:#260000)');
-    } else {
-        return (feature.get('ogr_style')  == 'PEN(c:#260000)');
-    }
-}
-
-
 function exp_entitiesL_7rule15_eval_expression(context) {
-    // ogr_style = 'PEN(c:#260000,w:0.15g)'
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (feature.get('ogr_style')  == 'PEN(c:#260000,w:0.15g)');
-    } else {
-        return (feature.get('ogr_style')  == 'PEN(c:#260000,w:0.15g)');
-    }
-}
-
-
-function exp_entitiesL_7rule16_eval_expression(context) {
     // ogr_style = 'PEN(c:#260000,w:0.18g)'
 
     var feature = context.feature;
@@ -2404,7 +2391,7 @@ function exp_entitiesL_7rule16_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule17_eval_expression(context) {
+function exp_entitiesL_7rule16_eval_expression(context) {
     // ogr_style = 'PEN(c:#260000,w:0.18g,p:"1.5g 0.5g")'
 
     var feature = context.feature;
@@ -2417,7 +2404,7 @@ function exp_entitiesL_7rule17_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule18_eval_expression(context) {
+function exp_entitiesL_7rule17_eval_expression(context) {
     // ogr_style = 'PEN(c:#260000,w:0.2g)'
 
     var feature = context.feature;
@@ -2430,7 +2417,7 @@ function exp_entitiesL_7rule18_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule19_eval_expression(context) {
+function exp_entitiesL_7rule18_eval_expression(context) {
     // ogr_style = 'PEN(c:#260000,w:0.35g)'
 
     var feature = context.feature;
@@ -2443,7 +2430,46 @@ function exp_entitiesL_7rule19_eval_expression(context) {
 }
 
 
+function exp_entitiesL_7rule19_eval_expression(context) {
+    // ogr_style = 'PEN(c:#26000000)'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('ogr_style')  == 'PEN(c:#26000000)');
+    } else {
+        return (feature.get('ogr_style')  == 'PEN(c:#26000000)');
+    }
+}
+
+
 function exp_entitiesL_7rule20_eval_expression(context) {
+    // ogr_style = 'PEN(c:#26000000,w:0.15g)'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('ogr_style')  == 'PEN(c:#26000000,w:0.15g)');
+    } else {
+        return (feature.get('ogr_style')  == 'PEN(c:#26000000,w:0.15g)');
+    }
+}
+
+
+function exp_entitiesL_7rule21_eval_expression(context) {
+    // ogr_style = 'PEN(c:#26000000,w:0.35g)'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('ogr_style')  == 'PEN(c:#26000000,w:0.35g)');
+    } else {
+        return (feature.get('ogr_style')  == 'PEN(c:#26000000,w:0.35g)');
+    }
+}
+
+
+function exp_entitiesL_7rule22_eval_expression(context) {
     // ogr_style = 'PEN(c:#4c2600)'
 
     var feature = context.feature;
@@ -2456,7 +2482,7 @@ function exp_entitiesL_7rule20_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule21_eval_expression(context) {
+function exp_entitiesL_7rule23_eval_expression(context) {
     // ogr_style = 'PEN(c:#4c2600,w:0.18g)'
 
     var feature = context.feature;
@@ -2469,7 +2495,7 @@ function exp_entitiesL_7rule21_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule22_eval_expression(context) {
+function exp_entitiesL_7rule24_eval_expression(context) {
     // ogr_style = 'PEN(c:#4c2600,w:0.25g)'
 
     var feature = context.feature;
@@ -2482,7 +2508,7 @@ function exp_entitiesL_7rule22_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule23_eval_expression(context) {
+function exp_entitiesL_7rule25_eval_expression(context) {
     // ogr_style = 'PEN(c:#4c2600,w:0.2g)'
 
     var feature = context.feature;
@@ -2495,7 +2521,7 @@ function exp_entitiesL_7rule23_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule24_eval_expression(context) {
+function exp_entitiesL_7rule26_eval_expression(context) {
     // ogr_style = 'PEN(c:#4c2600,w:0.3g)'
 
     var feature = context.feature;
@@ -2508,7 +2534,7 @@ function exp_entitiesL_7rule24_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule25_eval_expression(context) {
+function exp_entitiesL_7rule27_eval_expression(context) {
     // ogr_style = 'PEN(c:#7f3f00,w:0.18g)'
 
     var feature = context.feature;
@@ -2521,7 +2547,7 @@ function exp_entitiesL_7rule25_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule26_eval_expression(context) {
+function exp_entitiesL_7rule28_eval_expression(context) {
     // ogr_style = 'PEN(c:#7f7f7f,w:0.13g)'
 
     var feature = context.feature;
@@ -2534,7 +2560,7 @@ function exp_entitiesL_7rule26_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule27_eval_expression(context) {
+function exp_entitiesL_7rule29_eval_expression(context) {
     // ogr_style = 'PEN(c:#989898)'
 
     var feature = context.feature;
@@ -2547,7 +2573,7 @@ function exp_entitiesL_7rule27_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule28_eval_expression(context) {
+function exp_entitiesL_7rule30_eval_expression(context) {
     // ogr_style = 'PEN(c:#989898,w:0.18g)'
 
     var feature = context.feature;
@@ -2560,7 +2586,7 @@ function exp_entitiesL_7rule28_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule29_eval_expression(context) {
+function exp_entitiesL_7rule31_eval_expression(context) {
     // ogr_style = 'PEN(c:#a500a5,w:0.18g)'
 
     var feature = context.feature;
@@ -2573,7 +2599,7 @@ function exp_entitiesL_7rule29_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule30_eval_expression(context) {
+function exp_entitiesL_7rule32_eval_expression(context) {
     // ogr_style = 'PEN(c:#a500a5,w:0.2g)'
 
     var feature = context.feature;
@@ -2586,7 +2612,7 @@ function exp_entitiesL_7rule30_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule31_eval_expression(context) {
+function exp_entitiesL_7rule33_eval_expression(context) {
     // ogr_style = 'PEN(c:#a5a500,w:0.18g)'
 
     var feature = context.feature;
@@ -2599,7 +2625,7 @@ function exp_entitiesL_7rule31_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule32_eval_expression(context) {
+function exp_entitiesL_7rule34_eval_expression(context) {
     // ogr_style = 'PEN(c:#a5a500,w:0.2g)'
 
     var feature = context.feature;
@@ -2612,7 +2638,7 @@ function exp_entitiesL_7rule32_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule33_eval_expression(context) {
+function exp_entitiesL_7rule35_eval_expression(context) {
     // ogr_style = 'PEN(c:#ff0000)'
 
     var feature = context.feature;
@@ -2625,7 +2651,7 @@ function exp_entitiesL_7rule33_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule34_eval_expression(context) {
+function exp_entitiesL_7rule36_eval_expression(context) {
     // ogr_style = 'PEN(c:#ff0000,w:0.18g)'
 
     var feature = context.feature;
@@ -2638,7 +2664,7 @@ function exp_entitiesL_7rule34_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule35_eval_expression(context) {
+function exp_entitiesL_7rule37_eval_expression(context) {
     // ogr_style = 'PEN(c:#ff0000,w:0.18g,p:"1.5g 0.5g")'
 
     var feature = context.feature;
@@ -2651,7 +2677,7 @@ function exp_entitiesL_7rule35_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule36_eval_expression(context) {
+function exp_entitiesL_7rule38_eval_expression(context) {
     // ogr_style = 'PEN(c:#ff0000,w:0.2g)'
 
     var feature = context.feature;
@@ -2664,7 +2690,7 @@ function exp_entitiesL_7rule36_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule37_eval_expression(context) {
+function exp_entitiesL_7rule39_eval_expression(context) {
     // ogr_style = 'PEN(c:#ff7f00,w:0.13g)'
 
     var feature = context.feature;
@@ -2677,7 +2703,7 @@ function exp_entitiesL_7rule37_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule38_eval_expression(context) {
+function exp_entitiesL_7rule40_eval_expression(context) {
     // ogr_style = 'PEN(c:#ff7f00,w:0.18g)'
 
     var feature = context.feature;
@@ -2690,7 +2716,7 @@ function exp_entitiesL_7rule38_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule39_eval_expression(context) {
+function exp_entitiesL_7rule41_eval_expression(context) {
     // ogr_style = 'PEN(c:#ff7f00,w:0.2g)'
 
     var feature = context.feature;
@@ -2703,7 +2729,7 @@ function exp_entitiesL_7rule39_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule40_eval_expression(context) {
+function exp_entitiesL_7rule42_eval_expression(context) {
     // ogr_style = 'PEN(c:#ffff00)'
 
     var feature = context.feature;
@@ -2716,7 +2742,7 @@ function exp_entitiesL_7rule40_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule41_eval_expression(context) {
+function exp_entitiesL_7rule43_eval_expression(context) {
     // ogr_style = 'PEN(c:#ffff00,w:0.18g)'
 
     var feature = context.feature;
@@ -2729,7 +2755,7 @@ function exp_entitiesL_7rule41_eval_expression(context) {
 }
 
 
-function exp_entitiesL_7rule42_eval_expression(context) {
+function exp_entitiesL_7rule44_eval_expression(context) {
     // ogr_style = 'PEN(c:#ffff00,w:0.3g)'
 
     var feature = context.feature;

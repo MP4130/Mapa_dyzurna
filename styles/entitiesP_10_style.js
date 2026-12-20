@@ -5,6 +5,26 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
                        placement, textAlign, offsetX, offsetY, overflow, repeat) {
     var valueStr = (value !== null && value !== undefined) ? value.toString() : 'default';
     switch(valueStr) {
+        case '0040_11_2025_POMIAR_MUF_PRZY_ST_3':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(255,158,23,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
+        case '0515_07_2026_POMIAR_TRASOWANYCH_KABLI___LIGOTA':
+            return [ new ol.style.Style({
+        image: new ol.style.Circle({radius: 0.2 + size,
+            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(232,113,141,0.5)'})}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+			break;
+
         case 'SUT_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
@@ -15,7 +35,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '0010_06_2025_POMIAR_WYKRYTYCH_KABLI_OD_ST3_MIKOLOWSKA':
+        case '0271_05_2026_POMIAR_OSWIET__BAGIENNA':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(243,166,178,0.5)'})}),
@@ -25,7 +45,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '0463_12_2025_pomiar_istniej_kabli_przy_peronie_2_LIGOTA':
+        case '_BR_KS_SIECI_OS':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(114,155,111,0.5)'})}),
@@ -35,7 +55,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUW_O':
+        case '0 Opis rur oslonowych':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(213,180,60,0.5)'})}),
@@ -45,7 +65,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUG_O':
+        case '260703-0146':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(164,113,88,0.5)'})}),
@@ -55,7 +75,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '0040_11_2025_POMIAR_MUF_PRZY_ST_3':
+        case 'SUN_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(133,182,111,0.5)'})}),
@@ -65,7 +85,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUE_O':
+        case 'SUK_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(125,139,143,0.5)'})}),
@@ -75,7 +95,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '_BR_KS_SIECI_OS':
+        case 'SUE_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(145,82,45,0.5)'})}),
@@ -85,7 +105,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'D19_UZBROJENIE_SRK':
+        case 'SUP_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(190,178,151,0.5)'})}),
@@ -95,7 +115,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '0271_05_2026_POMIAR_OSWIET__BAGIENNA':
+        case '0463_12_2025_pomiar_istniej_kabli_przy_peronie_2_LIGOTA':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(196,60,57,0.5)'})}),
@@ -105,7 +125,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '260703-0146':
+        case '0':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(229,182,54,0.5)'})}),
@@ -115,7 +135,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUS_O':
+        case 'D19_UZBROJENIE_SRK':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(225,89,137,0.5)'})}),
@@ -125,7 +145,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'GAZ_TEKSTY':
+        case 'SUG_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(190,207,80,0.5)'})}),
@@ -135,7 +155,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '0 Opis rur oslonowych':
+        case 'SUS_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(152,125,183,0.5)'})}),
@@ -145,7 +165,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case '0515_07_2026_POMIAR_TRASOWANYCH_KABLI___LIGOTA':
+        case 'SUW_O':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(231,113,72,0.5)'})}),
@@ -155,7 +175,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUN_O':
+        case '0010_06_2025_POMIAR_WYKRYTYCH_KABLI_OD_ST3_MIKOLOWSKA':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(183,72,75,0.5)'})}),
@@ -165,7 +185,7 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
     })];
 			break;
 
-        case 'SUK_O':
+        case 'GAZ_TEKSTY':
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(255,158,23,0.5)'})}),
@@ -189,26 +209,6 @@ function categories_entitiesP_10(feature, value, size, resolution, labelText,
             return [ new ol.style.Style({
         image: new ol.style.Circle({radius: 0.2 + size,
             displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(141,90,153,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case 'SUP_O':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(243,166,178,0.5)'})}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case '0':
-            return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 0.2 + size,
-            displacement: [0, 0], stroke: new ol.style.Stroke({color: 'rgba(35,35,35,0.5)', lineDash: null, lineCap: 'butt', lineJoin: 'miter', width: 0.0}), fill: new ol.style.Fill({color: 'rgba(114,155,111,0.5)'})}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)

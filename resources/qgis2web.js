@@ -11,14 +11,14 @@ var map = new ol.Map({
         
         projection: new ol.proj.Projection({
             code: 'EPSG:2177',
-            //extent: [6568525.000000, 5564068.500000, 6580884.000000, 5571089.000000],
+            //extent: [6568525.000000, 5564068.500000, 6580641.500000, 5570512.500000],
             units: 'm'
         })
     })
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([6569209.008537, 5566141.373503, 6570442.040600, 5567073.495357], map.getSize());
+map.getView().fit([6568844.419092, 5563893.414383, 6578150.873259, 5571470.551883], map.getSize());
 
 //change cursor
 function pointerOnFeature(evt) {
